@@ -1,0 +1,6 @@
+[
+  {"id": 1, "title": "Борщ", "category": "суп", "amount": 4, "completed": false},
+  {"id": 2, "title": "Оливье", "category": "салат", "amount": 6, "completed": true},
+  {"id": 3, "title": "Щи", "category": "суп", "amount": 3, "completed": true},
+  {"id": 4, "title": "Компот", "category": "напиток", "amount": 8, "completed": false}
+]
